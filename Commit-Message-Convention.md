@@ -1,6 +1,7 @@
 |Tag Name|Description|
 |--|--|
 |Feat|새로운 기능 추가|
+|Update|Fix와 달리 원래 정상적으로 동작했지만 보완의 개념|
 |Fix|버그 수정|
 |Design|CSS 등 사용자 UI 디자인 변경|
 |!BREAKING CHANGE|커다란 API 변경의 경우|
